@@ -1,7 +1,8 @@
-# LangChain
+# LangChain（RAG 和 Agent 共用）
 langchain==1.2.12
 langchain-text-splitters==1.1.1
 langchain-openai==1.1.11
+langgraph>=1.1.1,<1.2.0
 
 # Web 服务
 fastapi==0.135.1
@@ -17,8 +18,10 @@ pydantic-settings==2.12.0
 openai==2.26.0
 
 # 向量数据库
-pymilvus==2.6.12
-milvus-lite
+# 注意：milvus-lite 只有 3.x 可用，pymilvus 必须同为 3.x，
+# 装成 2.x 会出现 gRPC too_many_pings 报错、检索卡死
+pymilvus>=3.0,<3.1
+milvus-lite>=3.0,<3.3
 
 # Tokenizer
 tiktoken==0.12.0
@@ -32,3 +35,6 @@ python-docx
 
 # 对话记忆（MySQL）
 pymysql
+
+# 测试
+pytest>=8.0

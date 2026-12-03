@@ -1,18 +1,33 @@
-# 环境与密钥
-.env
-.env.*
-
-# Python 缓存与虚拟环境
-__pycache__/
-*.pyc
-venv/
+# Python 虚拟环境
 .venv/
+venv/
 
-# 编辑器
+# IDE
 .idea/
 .vscode/
 
-# 数据与日志
-*.log
-data/
+# 测试缓存
+.pytest_cache/
+.test_tmp/
+
+# 截图、临时文件
+.screenshots/
+
+# 向量库数据（很大，不要提交）
 milvus_data/
+
+# 环境密钥文件
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 日志
+*.log
+
+# 操作系统垃圾
+.DS_Store
+Thumbs.db
